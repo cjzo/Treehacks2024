@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PollPass</title>
+    <link href="favicon.ico" rel="icon">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <h1>Voting Eligibility Check</h1>
+        <!-- Add the onsubmit attribute to the form -->
+        <form id="eligibilityForm" onsubmit="return verifyAndSubmit()">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" required>
+            </div>
+            <div class="form-group">
+                <label for="citizenship">Citizenship:</label>
+                <select id="citizenship" name="citizenship" required>
+                    <option value="">Select</option>
+                    <option value="US">United States</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            <button type="submit">Verify Eligibility</button>
+        </form>
+    </div>
+    
+    <script src="indexScript.js"></script>
+    <script src="a.js"></script>
+    <script src="b.js"></script>
+
+</body>
+</html>
